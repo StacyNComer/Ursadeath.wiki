@@ -18,7 +18,7 @@ The **Enemy Spawn Indicator** widget for showing an enemy's spawn count can be f
 
 The Spawn Indicators are always set as children of the PlayerHUDWidget's **Spawn Indicator Container** value. This should be set in the widget's **OnInitialized** event, and can be set to be set to be any Panel Widget added to the HUD Widget. Panel Widgets include Horizontal/Vertical Boxes, Grids, etc. and have their own section in the "Designer" screen when placing widget components.
 
-You can control the **subclass of Enemy Spawn Indicator** created by the HUD Widget by setting the HUD Widget's **Enemy Spawn Indicator Class** value.
+You can control the **subclass of Enemy Spawn Indicator** used by setting the HUD Widget's **Enemy Spawn Indicator Class** value.
 
 Finally, the **Spawn Icons** for all non-Squire enemies can be found in the **DT_KnightSpawningData** data table in the "Enemies/Core" folder. The icon for Squire Type enemies can be edited in the **BP_UrsadeathGameInstance** blueprint. This blueprint is in the "Core" folder. You can also change which data table non-Squire enemies get their icons from in this blueprint if you need to do this for some reason (It should already be set to "DT_KnightSpawningData").
 
