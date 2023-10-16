@@ -14,7 +14,7 @@ These events are called automatically whenever the player's health/energy are ch
 
 # Spawn Indicators
 
-The widget for  the **Enemy Spawn Indicator** for showing an enemy's spawn count can be found in the UI folder. When gameplay begins, the **PlayerHUDWidget** is populated with one Spawn Indicator each enemy type in the game, with the exception of Squire type enemies (the smaller ones) which all share a single indicator. The Spawn Indicators are always set as children of the PlayerHUDWidget's **Spawn Indicator Container** value. This should be set in the **OnInitialized** event, and can be set to be set to be any Panel Widget added to the HUD Widget. Panel Widgets include Horizontal/Vertical Boxes, Grids, etc. and have their own section in the "Designer" screen when placing widget components).
+The **Enemy Spawn Indicator** widget for showing an enemy's spawn count can be found in the UI folder. When gameplay begins, the **PlayerHUDWidget** is populated with one Spawn Indicator each enemy type in the game, with the exception of Squire type enemies (the smaller ones) which all share a single indicator. The Spawn Indicators are always set as children of the PlayerHUDWidget's **Spawn Indicator Container** value. This should be set in the **OnInitialized** event, and can be set to be set to be any Panel Widget added to the HUD Widget. Panel Widgets include Horizontal/Vertical Boxes, Grids, etc. and have their own section in the "Designer" screen when placing widget components).
 
 You can control the **subclass of Enemy Spawn Indicator** created by the HUD Widget by setting the HUD Widget's **Enemy Spawn Indicator Class** value.
 
