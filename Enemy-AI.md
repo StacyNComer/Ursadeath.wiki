@@ -1,3 +1,11 @@
+# Enemy Blueprints
+
+## Important Events
+
+**On Spawn Sequence End** - As long as the **Spawn Instantly** value isn't set to true, enemies have a brief delay before they are given their AI. This delay, known as **"Spawning In"**, is represented by them having a glowing yellow texture and remaining in their default pose. After an enemy finishes **Spawning** and has been given their AI, the OnSpawnSequenceEnd event is called. This event is especially useful if a Blackboard value needs to be set when an enemy spawns.
+
+**On Interrupted** - Currently called whenever the enemy is stunned or dies. When either of these occur, an enemy's AI is paused and they cancel any current movement. However, any behavior not controlled by the enemy's **Movement Component** or **Behavior Tree** (like, for instance, an ongoing attack controlled by the enemy blueprint or their animations) might still continue even though the enemy is stunned or dead! This event is useful for ending such behaviors.
+
 # Enemy Animations
 
 All enemy animation blueprints should be derived from the **UDEnemyAnimInstance** class. This class simply keeps the blueprint updated on the enemy's state. Here are the values derived enemy blueprints have. Note that all of these values update automatically:
