@@ -10,8 +10,12 @@ I've linked certain properties of the WBP_DefaultButton to variables so that the
 
 If for some reason you need to change any of this behavior, you can find where this is coded in the blueprint's Pre Construct event. As long as you only edit the blueprint nodes, and don't delete the variables themselves, your changes shouldn't cause anything irreversible to happen.
 
+# Do I Need to Do Anything When Placing the Button in Another Blueprint?
+
+Nope! Once you bind the "OnClick" event, the button should work just like a typical Unreal Engine button. In fact, it will even work when using a controller!
+
 # Custom UDButtons
 
 If you want multiple preset button formats, don't be afraid to make child widget blueprints with the WBP_DefaultButton widget as the parent.
 
-You can also, of course, make your own UDButton derived widget blueprints if you want different buttons with drastically different styles/formats. All you need to do this is to create a widget blueprint with "UDButton" class as its parent class (this is the C++ class the DefaultButton is derived from). Once the blueprint is created, you'll need to place a button named "Button" and a textblock named "ButtonText" for the blueprint to work! If these are not present in the widget blueprint when attempting to compile, Unreal Engine should helpfully remind you what components need to be placed and what they should be named.
+You can also, of course, make your own UDButton derived widget blueprints if you want different buttons with drastically different styles/formats. All you need to do this is to create a widget blueprint with "UDButton" class as its parent class (this is the C++ class the DefaultButton is derived from). Once the blueprint is created, you'll need to place a button named "Button" and a textblock named "ButtonText" for the blueprint to work! If these are not present in the widget blueprint when attempting to compile, Unreal Engine should helpfully remind you what components need to be placed and what they should be named. Also, to make your custom button work with controllers, you'll need to place a **WBP_ControllerButtonLink" anywhere in the widget blueprint and set the COntrollerButtonLink's "Linked Button" variable to be the button you placed earlier.
